@@ -1,0 +1,4 @@
+# Site settings. Lines starting with # are notes that Jekyll ignores.
+title: My Blog
+description: Short notes on what I'm learning.
+theme: minima
